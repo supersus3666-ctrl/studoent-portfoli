@@ -1,1 +1,1 @@
-# studoent-portfoli
+# study_cpp
